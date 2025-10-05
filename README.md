@@ -35,15 +35,6 @@ This project is perfect for beginners learning **PHP, MySQL, AJAX, and responsiv
 
 ---
 
-## **Screenshots**
-
-![Dashboard Light Mode](screenshots/dashboard-light.png)  
-![Dashboard Dark Mode](screenshots/dashboard-dark.png)  
-
-> *Add your own screenshots under a `screenshots` folder.*
-
----
-
 ## **Project Structure**
 
 ```
